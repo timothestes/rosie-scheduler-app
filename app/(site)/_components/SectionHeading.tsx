@@ -1,8 +1,10 @@
 import Link from 'next/link';
 
+// Menu links jump to these headings. The scroll margin equals the section's own
+// top padding, so a jump lands on the section's top edge, not flush on the text.
 export function SectionHeading({ children, id }: { children: React.ReactNode; id?: string }) {
   return (
-    <h2 id={id} className="rq-display text-[2.75rem]">
+    <h2 id={id} className="rq-display scroll-mt-16 text-[2.75rem] lg:scroll-mt-[4.5rem]">
       {children}
     </h2>
   );
