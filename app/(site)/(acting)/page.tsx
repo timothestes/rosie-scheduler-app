@@ -80,7 +80,7 @@ export default function HomePage() {
       </section>
 
       {/* About */}
-      <section aria-labelledby="about" className="scroll-mt-6 border-t border-rq-rule">
+      <section aria-labelledby="about" className="border-t border-rq-rule">
         <div className={`${shell} grid grid-cols-1 gap-x-14 gap-y-10 py-16 lg:grid-cols-12 lg:py-[4.5rem]`}>
           <div className="lg:col-span-3">
             <Image
@@ -134,7 +134,7 @@ export default function HomePage() {
       {/* The work, on the dark house band */}
       <div className="rq-house bg-rq-house text-rq-house-ink">
         <div className={`${shell} flex flex-col gap-14 py-16 lg:py-[4.5rem]`}>
-          <section aria-labelledby="clips" className="scroll-mt-6">
+          <section aria-labelledby="clips">
             <SectionHeading id="clips">Clips</SectionHeading>
             <div className="mt-6">
               <ClipPlayer videos={performanceVideos} />
@@ -156,7 +156,7 @@ export default function HomePage() {
       </div>
 
       {/* Headshots */}
-      <section aria-labelledby="headshots" className="scroll-mt-6">
+      <section aria-labelledby="headshots">
         <div className={`${shell} py-16 lg:py-[4.5rem]`}>
           <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
             <SectionHeading id="headshots">Headshots</SectionHeading>
@@ -183,7 +183,7 @@ export default function HomePage() {
       </section>
 
       {/* Resume */}
-      <section aria-labelledby="resume" className="scroll-mt-6 border-t border-rq-rule">
+      <section aria-labelledby="resume" className="border-t border-rq-rule">
         <div className={`${shell} grid grid-cols-1 gap-x-14 gap-y-8 py-16 lg:grid-cols-12 lg:py-[4.5rem]`}>
           <div className="flex flex-col items-start gap-6 lg:col-span-4">
             <SectionHeading id="resume">Resume</SectionHeading>
@@ -209,7 +209,7 @@ export default function HomePage() {
       </section>
 
       {/* Contact */}
-      <section aria-labelledby="contact" className="scroll-mt-6 border-t border-rq-rule">
+      <section aria-labelledby="contact" className="border-t border-rq-rule">
         <div className={`${shell} grid grid-cols-1 gap-x-14 gap-y-8 py-16 lg:grid-cols-12 lg:py-[4.5rem]`}>
           <div className="flex flex-col gap-5 lg:col-span-4">
             <SectionHeading id="contact">Contact me</SectionHeading>

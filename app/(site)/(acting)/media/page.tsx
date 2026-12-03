@@ -22,14 +22,14 @@ export default function MediaPage() {
 
       <div className="rq-house bg-rq-house text-rq-house-ink">
         <div className={`${shell} flex flex-col gap-16 py-16 lg:py-[4.5rem]`}>
-          <section aria-labelledby="clips" className="scroll-mt-6">
+          <section aria-labelledby="clips">
             <SectionHeading id="clips">Clips</SectionHeading>
             <div className="mt-6">
               <ClipPlayer videos={performanceVideos} />
             </div>
           </section>
 
-          <section aria-labelledby="production-photos" className="scroll-mt-6">
+          <section aria-labelledby="production-photos">
             <SectionHeading id="production-photos">Production photos</SectionHeading>
             <div className="mt-6">
               <PhotoGallery photos={productionPhotos} />
