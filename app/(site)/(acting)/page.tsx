@@ -112,8 +112,8 @@ export default function HomePage() {
               <h3 className="rq-label">Currently</h3>
               <p>
                 I am revelling in the joy of newlywed life and am working on Bellevue Charter School’s
-                production of How to Train Your Dragon Jr! Catch these kids put on an amazing show at
-                the Clark Center in Arroyo Grande on January 30th.
+                production of How to Train Your Dragon Jr! Catch these kids putting on an amazing show
+                at the Clark Center in Arroyo Grande on January 30th.
               </p>
             </div>
             <div className="flex flex-col gap-2 border-t border-rq-rule pt-3.5">
